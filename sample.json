@@ -1,0 +1,22 @@
+[
+  {
+    "id": "I1",
+    "state": "Open",
+    "priority": "High"
+  },
+  {
+    "id": "I2",
+    "state": "Closed",
+    "priority": "High"
+  },
+  {
+    "id": "I3",
+    "state": "Open",
+    "priority": "Low"
+  },
+  {
+    "id": "I4",
+    "state": "Open",
+    "priority": "High"
+  }
+]
