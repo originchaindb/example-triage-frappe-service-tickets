@@ -1,6 +1,6 @@
 # Triage Frappe service tickets
 
-**Equipment services** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3806) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#triage-frappe-service-tickets)
+**Equipment services** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3806)
 
 **Which service requests should the team see first?** A service desk in Frappe has urgent issues mixed with completed work. A small review queue keeps closed tickets off the morning board.
 
